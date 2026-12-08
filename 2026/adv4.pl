@@ -1,4 +1,3 @@
-:- use_module(library(clpfd)).
 :- initialization(main, main).
 % :- debug(info). % uncomment to turn on debug output
 
